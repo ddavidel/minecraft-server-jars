@@ -37,10 +37,10 @@ TYPE_MAP = {
         "filename": "pufferfish_version_list.json",
         "url": "https://mcutils.com/api/server-jars/pufferfish",
     },
-    "craftbukkit": {
-        "filename": "craftbukkit_version_list.json",
-        "url": "https://mcutils.com/api/server-jars/craftbukkit",
-    },
+    # "craftbukkit": {  # No longer supported by mcutils API
+    #     "filename": "craftbukkit_version_list.json",
+    #     "url": "https://mcutils.com/api/server-jars/craftbukkit",
+    # },
     "folia": {
         "filename": "folia_version_list.json",
         "url": "https://mcutils.com/api/server-jars/folia",
